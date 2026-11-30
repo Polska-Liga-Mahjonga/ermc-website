@@ -93,6 +93,11 @@ centre_hotels:
 
       **Price:** about €80 per night
 
+      **Discount code: ERMC2027**, 15% off the daily rate for stays from 4 to 9 August 2027.
+      To use it, book directly with the hotel's reservations team and quote the code:
+      [reservation.katowice@lombard-hotels.com](mailto:reservation.katowice@lombard-hotels.com),
+      +48 32 783 81 37 or +48 32 783 81 06.
+
       *ul. Sokolska 24*
     url: "https://www.wyndhamhotels.com/vienna-house/katowice-poland/vienna-house-easy-katowice/overview"
     btn_label: "Hotel website"
