@@ -179,3 +179,9 @@ table.all-borders {
     }
   }
 }
+
+// Header logo: the wide ERMC "Katowice 2027" logo replaces the text title.
+.site-logo img {
+  max-height: 2.5rem;
+  width: auto;
+}
