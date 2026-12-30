@@ -1,13 +1,14 @@
-{% capture logo_path %}{{ site.logo }}{% endcapture %}
+{%- comment -%} Header logo: the ERMC logo with "Katowice 2027". site.logo (the PLM mark) is still used for icons and link previews. {%- endcomment -%}
+{% capture logo_path %}/assets/images/logo-header.png{% endcapture %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         {% unless logo_path == empty %}
-        <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt=""></a>
+        <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.data.ui-text[site.locale].title | default: site.title }}" width="1142" height="240"></a>
         {% endunless %}
-        <a class="site-title" href="{{ '/' | relative_url }}">
+        <a class="site-title screen-reader-text" href="{{ '/' | relative_url }}" tabindex="-1" aria-hidden="true">
           {{ site.data.ui-text[site.locale].title | default: site.title }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
         </a>
